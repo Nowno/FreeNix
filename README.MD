@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">FreeNix</h1>
 
-Bypass VOIP restriction without a proxy for Discord Phoenix (Discord's new rust client).
+Bypass VOIP restrictions without a proxy for Discord Phoenix (Discord's new rust client).
 Similar to  [DRover](https://github.com/hdrover/discord-drover) except it only does Direct mode (and works on Discord Phoenix). 
 
 Discord now only looks for its system DLLs in the system folder so we can't just swap a dll (i.e. formerly versions.dll) to load our code. By recycling some code I had (hence the overengineering) I made this work quickly in two parts:
