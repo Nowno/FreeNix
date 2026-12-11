@@ -1,9 +1,6 @@
 <p align="center">
   <img src="Assets/FreeNix.svg" alt="FreeNix logo" width="192"><br>
   <img src="Assets/FreeNixTitle.svg" alt="FreeNix" width="180">
-</p>
-
-<p align="center">
   Bypass VoIP restrictions without a proxy.
 </p>
 
