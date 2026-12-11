@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/FreeNix.svg" alt="FreeNix logo" width="256" height="256">
+  <img src="Assets/FreeNix.svg" alt="FreeNix logo" width="256" height="256">
 </p>
 <h1 align="center">FreeNix</h1>
 
