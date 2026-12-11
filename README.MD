@@ -13,7 +13,7 @@ Discord now only looks for its system DLLs in the system folder so we can't just
 Agent takes **~1.5MB of memory** and **0% CPU** so having it run all the time should not be a problem for anyone. Because the way we monitor discord starts requires admin privileges (ETW instead of polling processes modules), I've also attached a .bat that installs the program as a task on startup to avoid needing to deal with a UAC dialogue every start up.
 
 Instructions:
-1. Build from source or Download 
+1. Build from source or [Download](https://github.com/Nowno/FreeNix/releases/tag/Release) 
 2. Put `FreeNix.Agent.exe`, `FreeNix.Hook.dll`, and `install-autostart.bat` in the same directory (one that'll remain)
 3. Run `FreeNix.Agent.exe`
 4. Restart Discord.
