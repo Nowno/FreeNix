@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512"
+     viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">FreeNix</title>
+  <defs>
+    <linearGradient id="tile-color" x2="0" y2="1" color-interpolation="sRGB">
+      <stop offset="0" stop-color="#FF4B46"/>
+      <stop offset=".24" stop-color="#FC413A"/>
+      <stop offset=".77" stop-color="#F62C23"/>
+      <stop offset=".87" stop-color="#FB3824"/>
+      <stop offset=".935" stop-color="#FF742C"/>
+      <stop offset=".98" stop-color="#FFA752"/>
+      <stop offset="1" stop-color="#FFD79A"/>
+    </linearGradient>
+    <linearGradient id="rim-color" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFAEA6"/>
+      <stop offset=".48" stop-color="#FF796C"/>
+      <stop offset=".78" stop-color="#FF8A6F"/>
+      <stop offset="1" stop-color="#FFE2AE"/>
+    </linearGradient>
+    <linearGradient id="phoenix-color" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".72" stop-color="#FEFEFC"/>
+      <stop offset="1" stop-color="#EFE8EA"/>
+    </linearGradient>
+    <radialGradient id="corner-light">
+      <stop offset="0" stop-color="#FFCD73" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#FF9A31" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile-clip">
+      <rect x="32" y="31" width="448" height="448" rx="112"/>
+    </clipPath>
+    <filter id="halo" x="-.12" y="-.12" width="1.24" height="1.24"
+            color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="phoenix-shadow" x="-.15" y="-.15" width="1.3" height="1.4"
+            color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#630516" flood-opacity=".64"/>
+    </filter>
+  </defs>
+  <rect id="outer-glow" x="33" y="32" width="446" height="446" rx="112"
+        fill="none" stroke="url(#rim-color)" stroke-width="15" opacity=".54" filter="url(#halo)"/>
+  <rect id="background" x="32" y="31" width="448" height="448" rx="112"
+        fill="url(#tile-color)"/>
+  <g id="orange-glow" clip-path="url(#tile-clip)">
+    <ellipse cx="72" cy="462" rx="108" ry="79" fill="url(#corner-light)"/>
+    <ellipse cx="440" cy="462" rx="108" ry="79" fill="url(#corner-light)"/>
+  </g>
+  <rect id="beveled-rim" x="35" y="34" width="442" height="442" rx="109"
+        fill="none" stroke="url(#rim-color)" stroke-width="6"/>
+  <path id="phoenix" fill="url(#phoenix-color)" filter="url(#phoenix-shadow)" d="
+    M 76,111
+    C 96,144 135,152 175,174
+    C 205,190 222,209 232,233
+    C 232,214 239,201 251,194
+    C 252,185 248,175 241,167
+    C 258,171 271,179 278,191
+    C 286,192 293,199 295,209
+    C 286,203 277,207 273,215
+    C 269,222 273,234 280,242
+    C 294,213 308,191 337,174
+    C 377,152 416,144 436,111
+    C 434,161 410,194 362,217
+    C 388,212 410,202 427,186
+    C 415,228 381,254 335,264
+    C 359,266 381,260 401,248
+    C 382,282 345,299 303,299
+    C 306,328 324,349 350,360
+    C 319,365 292,354 276,333
+    C 278,360 270,384 256,402
+    C 242,384 234,360 236,333
+    C 220,354 193,365 162,360
+    C 188,349 206,328 209,299
+    C 167,299 130,282 111,248
+    C 131,260 153,266 177,264
+    C 131,254 97,228 85,186
+    C 102,202 124,212 150,217
+    C 102,194 78,161 76,111 Z"/>
+</svg>
