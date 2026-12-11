@@ -1,9 +1,24 @@
 <p align="center">
-  <img src="Assets/FreeNix.svg" alt="FreeNix logo" width="256" height="256">
+  <img src="Assets/FreeNix.svg" alt="FreeNix logo" width="192" height="192">
 </p>
+
 <h1 align="center">FreeNix</h1>
 
-![Downloads](https://img.shields.io/github/downloads/Nowno/FreeNix/total)
+<p align="center">
+  Bypass VoIP restrictions without a proxy.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Nowno/FreeNix/releases">
+    <img src="https://img.shields.io/github/downloads/Nowno/FreeNix/total?style=flat-square&color=F44336&logo=github&label=Downloads" alt="Downloads">
+  </a>
+  <a href="https://github.com/Nowno/FreeNix/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Nowno/FreeNix?style=flat-square&color=F44336&label=Release" alt="Release">
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square" alt="Windows">
+</p>
+
+---
 
 Bypass VOIP restrictions without a proxy for Discord Phoenix (Discord's new rust client).
 Similar to  [DRover](https://github.com/hdrover/discord-drover) except it only does Direct mode (and works on Discord Phoenix). 
