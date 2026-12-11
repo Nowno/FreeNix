@@ -9,12 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nowno/FreeNix/releases">
-    <img src="https://img.shields.io/github/downloads/Nowno/FreeNix/total?style=flat-square&color=F44336&logo=github&label=Downloads" alt="Downloads">
-  </a>
-  <a href="https://github.com/Nowno/FreeNix/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Nowno/FreeNix?style=flat-square&color=F44336&label=Release" alt="Release">
-  </a>
+  <a href="https://github.com/Nowno/FreeNix/releases"><img src="https://img.shields.io/github/downloads/Nowno/FreeNix/total?style=flat-square&color=F44336&logo=github&label=Downloads" alt="Downloads"></a>
+  <a href="https://github.com/Nowno/FreeNix/releases/latest"><img src="https://img.shields.io/github/v/release/Nowno/FreeNix?style=flat-square&color=F44336&label=Version" alt="Version"></a>
   <img src="https://img.shields.io/badge/Platform-Windows-0078D4?style=flat-square" alt="Windows">
 </p>
 
