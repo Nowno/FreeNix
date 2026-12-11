@@ -14,7 +14,7 @@ Agent takes **~1.5MB of memory** and **0% CPU** so having it run all the time sh
 
 Instructions:
 1. Build from source or [Download](https://github.com/Nowno/FreeNix/releases/tag/Release) 
-2. Put `FreeNix.Agent.exe`, `FreeNix.Hook.dll`, and `install-autostart.bat` in the same directory (one that'll remain)
+2. Put `FreeNix.Agent.exe`, `FreeNix.Hook.dll`, and `install-autostart.bat` in the same directory (one that'll remain i.e. Documents/FreeNix)
 3. Run `FreeNix.Agent.exe`
 4. Restart Discord.
 5. Run `install-autostart.bat` if you want to have it start automatically on startup.
