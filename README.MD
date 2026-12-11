@@ -11,9 +11,6 @@
 
 ---
 
-FreeNix enables unrestricted VoIP communication for Discord Phoenix, without requiring a proxy.
-
-Similar to [DRover](https://github.com/hdrover/discord-drover), but exclusively implements Direct mode and supports Discord Phoenix.
 Bypass VOIP restrictions without a proxy for Discord Phoenix (Discord's new rust client).
 Similar to  [DRover](https://github.com/hdrover/discord-drover) except it only does Direct mode (and works on Discord Phoenix). 
 
